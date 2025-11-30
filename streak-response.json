@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "data": {
+    "current_streak": 1,
+    "longest_streak": 1,
+    "last_login_date": "2025-11-25",
+    "total_logins": 8
+  },
+  "timestamp": "2025-11-25T18:37:15.003266"
+}
